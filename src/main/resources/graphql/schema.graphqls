@@ -1,0 +1,30 @@
+type Query{
+
+accountsList : [BankAccount]
+    findById(id : String) : BankAccount
+    customers : [Customer]
+}
+type Mutation{
+    addAccount(bankAccount : BankAccountDto):BankAccount
+    updateAccount(id : String,bankAccount : BankAccountDto):BankAccount
+    deleteAccount(id : String) : Boolean
+}
+type Customer{
+    id : Float
+    name : String
+    bankAccounts : [BankAccount]
+}
+
+type BankAccount{
+id : String,
+createdAt : Float,
+Balance : Float,
+currency : String,
+    type : String
+customer : Customer
+}
+input BankAccountDto{
+    Balance : Float,
+    currency : String,
+    type : String
+}

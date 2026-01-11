@@ -1,0 +1,19 @@
+package org.bank.bankaccountservice.dto;
+
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import org.bank.bankaccountservice.enums.AccountType;
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+
+public class BankRequestDto {
+    private Double balance;
+    private String currency;
+    private AccountType type;
+}
